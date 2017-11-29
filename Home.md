@@ -4,4 +4,11 @@ Welcome to the Intercom HelloWorld Acess Control wiki! The goal of this project 
 # Product Tree idealized
 ![Product Tree idealized](https://github.com/Pandolango/Intercom-Hello-World-/blob/master/docs/Product%20Tree.png)
 # Hardware Required
+
+The hardware used to construct the project were:
+* Raspberry PI
+* Router: to acess Rapberry PI without a HDMI monitor or adaptor
+* Computer: To acess the Raspberry and program him
+* LED: To simulate the analog signal send to the maglock door
+
 ![Hardware Required](https://github.com/Pandolango/Intercom-Hello-World-/blob/master/docs/hardware.jpg)
