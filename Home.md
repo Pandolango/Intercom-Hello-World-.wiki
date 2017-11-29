@@ -7,8 +7,9 @@ Welcome to the Intercom HelloWorld Acess Control wiki! The goal of this project 
 
 The hardware used to construct the project were:
 * Raspberry PI
-* Router: To acess Rapberry PI without a HDMI monitor or adaptor
-* Computer: To acess the Raspberry PI via SSH or VNC
+* Router: To acess Rapberry PI without a HDMI monitor or adaptor 
+* Computer: To acess the Raspberry PI via SSH or VNC and program an Smartphone APP
 * LED and resistor: To simulate the maglock door system receiving an analog signal 
+* Smartphone: To test the APP
  
 ![Hardware Required](https://github.com/Pandolango/Intercom-Hello-World-/blob/master/docs/hardware.jpg)
